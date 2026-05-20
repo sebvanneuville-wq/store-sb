@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Redirection...</title>
+
+    <!-- Fallback meta refresh -->
+    <meta http-equiv="refresh" content="2; url=companyportal:ApplicationId">
+
+    <script>
+        window.onload = function () {
+            // Redirection immédiate via JavaScript
+            window.location.href = "companyportal:ApplicationId";
+        };
+    </script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Redirection en cours...</h2>
+    <p>Si rien ne se passe, cliquez ci-dessous :</p>
+
+    <a href="companyportal:ApplicationId">
+        Ouvrir l'application manuellement
+    </a>
+
+</body>
+</html>
